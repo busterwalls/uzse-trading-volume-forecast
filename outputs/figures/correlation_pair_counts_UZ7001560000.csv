@@ -1,0 +1,9 @@
+,price_start,price_change_pct,sales_units,lag1_sales,is_weekend,is_holiday,rating_start,review_count_start
+price_start,64,63,64,63,64,64,0,0
+price_change_pct,63,63,63,63,63,63,0,0
+sales_units,64,63,64,63,64,64,0,0
+lag1_sales,63,63,63,63,63,63,0,0
+is_weekend,64,63,64,63,64,64,0,0
+is_holiday,64,63,64,63,64,64,0,0
+rating_start,0,0,0,0,0,0,0,0
+review_count_start,0,0,0,0,0,0,0,0

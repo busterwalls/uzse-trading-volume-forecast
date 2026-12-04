@@ -1,0 +1,15 @@
+{
+  "first_load": {
+    "inserted": 128,
+    "existing": 0
+  },
+  "replay_load": {
+    "inserted": 0,
+    "existing": 128
+  },
+  "invalid_batch": "rejected: changed measurements for existing interval UZ7043200003 2026-11-27T00:00:00+05:00",
+  "rows_in_database": 128,
+  "rows_in_clean_panel": 128,
+  "database_matches_panel_counts_and_totals": true,
+  "extracted_equals_panel": true
+}

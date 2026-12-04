@@ -1,0 +1,118 @@
+{
+  "evaluation": {
+    "UZ7001560000": {
+      "curve_replay": {
+        "mae": 27014.206509925156,
+        "rmse": 28788.98571768588,
+        "n": 4,
+        "numpy_check": {
+          "mae": 27014.206509925156,
+          "rmse": 28788.98571768588,
+          "n": 4
+        }
+      },
+      "curve_exante": {
+        "mae": 26635.699004262857,
+        "rmse": 28248.952114524498,
+        "n": 4,
+        "numpy_check": {
+          "mae": 26635.699004262857,
+          "rmse": 28248.952114524498,
+          "n": 4
+        }
+      },
+      "last_value_baseline": {
+        "mae": 17593.5,
+        "rmse": 32686.72867541198,
+        "n": 4,
+        "numpy_check": {
+          "mae": 17593.5,
+          "rmse": 32686.72867541198,
+          "n": 4
+        }
+      },
+      "training_mean_baseline_supplementary": {
+        "mae": 27937.274999999998,
+        "rmse": 28850.46182650288,
+        "n": 4
+      },
+      "baseline_value_units": 2940.0,
+      "training_mean_units": 28114.55,
+      "curve_beats_last_value_mae": false,
+      "curve_beats_last_value_rmse": true
+    },
+    "UZ7043200003": {
+      "curve_replay": {
+        "mae": 69032.22562974902,
+        "rmse": 105460.21798372507,
+        "n": 4,
+        "numpy_check": {
+          "mae": 69032.22562974902,
+          "rmse": 105460.21798372507,
+          "n": 4
+        }
+      },
+      "curve_exante": {
+        "mae": 69239.75,
+        "rmse": 105083.66764144723,
+        "n": 4,
+        "numpy_check": {
+          "mae": 69239.75,
+          "rmse": 105083.66764144723,
+          "n": 4
+        }
+      },
+      "last_value_baseline": {
+        "mae": 73537.75,
+        "rmse": 113342.70838589486,
+        "n": 4,
+        "numpy_check": {
+          "mae": 73537.75,
+          "rmse": 113342.70838589486,
+          "n": 4
+        }
+      },
+      "training_mean_baseline_supplementary": {
+        "mae": 69239.75,
+        "rmse": 102666.94953184924,
+        "n": 4
+      },
+      "baseline_value_units": 32063.0,
+      "training_mean_units": 53905.51666666667,
+      "curve_beats_last_value_mae": true,
+      "curve_beats_last_value_rmse": true
+    }
+  },
+  "classification": {
+    "UZ7001560000": {
+      "threshold": 15470.0,
+      "f1": 0.0,
+      "majority_baseline_f1": 0.0,
+      "confusion_matrix": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "UZ7043200003": {
+      "threshold": 20876.0,
+      "f1": 0.8571428571428571,
+      "majority_baseline_f1": 0.0,
+      "confusion_matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  }
+}

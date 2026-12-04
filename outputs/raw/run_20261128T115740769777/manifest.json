@@ -1,0 +1,71 @@
+{
+  "status": "failed",
+  "adapter": "uzse",
+  "source_kind": "stock_exchange_daily_summary",
+  "history_dates_are_not_capture_dates": true,
+  "requested_url": "https://www.uzse.uz/isu_infos/STK",
+  "requested_window": {
+    "begin": "27.08.2026",
+    "end": "27.11.2026",
+    "mode": "rolling",
+    "months": 3,
+    "resolved_at_tashkent": "2026-11-28T11:57:40.768417+05:00"
+  },
+  "timezone_note": "UZSE dates are Tashkent calendar days (UTC+05:00); stored as Asia/Tashkent",
+  "attribution": "Source: Tashkent Republican Stock Exchange (UZSE), https://www.uzse.uz",
+  "started_at_tashkent": "2026-11-28T11:57:40.770137+05:00",
+  "captures": [],
+  "log": [
+    {
+      "event": "dates_typed",
+      "isin": "UZ7043200003",
+      "begin": "27.08.2026",
+      "end": "27.11.2026"
+    },
+    {
+      "event": "page_size_all_selected",
+      "isin": "UZ7043200003"
+    },
+    {
+      "event": "attempt_failed",
+      "ticker": "URTS",
+      "attempt": 1,
+      "error": "page summary lacks 'Цена закрытия'"
+    },
+    {
+      "event": "dates_typed",
+      "isin": "UZ7043200003",
+      "begin": "27.08.2026",
+      "end": "27.11.2026"
+    },
+    {
+      "event": "page_size_all_selected",
+      "isin": "UZ7043200003"
+    },
+    {
+      "event": "attempt_failed",
+      "ticker": "URTS",
+      "attempt": 2,
+      "error": "page summary lacks 'Цена закрытия'"
+    },
+    {
+      "event": "dates_typed",
+      "isin": "UZ7043200003",
+      "begin": "27.08.2026",
+      "end": "27.11.2026"
+    },
+    {
+      "event": "page_size_all_selected",
+      "isin": "UZ7043200003"
+    },
+    {
+      "event": "attempt_failed",
+      "ticker": "URTS",
+      "attempt": 3,
+      "error": "page summary lacks 'Цена закрытия'"
+    }
+  ],
+  "error_type": "ValueError",
+  "error_message": "page summary lacks 'Цена закрытия'",
+  "failed_at_tashkent": "2026-11-28T11:57:50.397440+05:00"
+}

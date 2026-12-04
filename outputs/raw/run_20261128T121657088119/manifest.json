@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "adapter": "uzse",
+  "source_kind": "stock_exchange_daily_summary",
+  "history_dates_are_not_capture_dates": true,
+  "requested_url": "https://www.uzse.uz/isu_infos/STK",
+  "requested_window": {
+    "begin": "27.08.2026",
+    "end": "27.11.2026",
+    "mode": "rolling",
+    "months": 3,
+    "resolved_at_tashkent": "2026-11-28T12:16:57.086943+05:00"
+  },
+  "timezone_note": "UZSE dates are Tashkent calendar days (UTC+05:00); stored as Asia/Tashkent",
+  "attribution": "Source: Tashkent Republican Stock Exchange (UZSE), https://www.uzse.uz",
+  "started_at_tashkent": "2026-11-28T12:16:57.088312+05:00",
+  "captures": [
+    {
+      "path": "uzse_URTS_27082026_27112026.html",
+      "sha256": "102c889e35658e2a0d28ad04a3e12ae33a2329928cebec8338407d09c9e44b10",
+      "rows": 64,
+      "dom_rows": 64,
+      "visible_rows": 64,
+      "ticker": "URTS",
+      "isin": "UZ7043200003",
+      "collected_at_tashkent": "2026-11-28T12:17:01.940298+05:00",
+      "url": "https://www.uzse.uz/isu_infos/STK?isu_cd=UZ7043200003&begin_date=27.08.2026&end_date=27.11.2026"
+    },
+    {
+      "path": "uzse_AGBA_27082026_27112026.html",
+      "sha256": "b810c137ee1649b8b54d589d68879e618bab2760ffca7e70586bea21e1b03b8d",
+      "rows": 64,
+      "dom_rows": 64,
+      "visible_rows": 64,
+      "ticker": "AGBA",
+      "isin": "UZ7001560000",
+      "collected_at_tashkent": "2026-11-28T12:17:02.974434+05:00",
+      "url": "https://www.uzse.uz/isu_infos/STK?isu_cd=UZ7001560000&begin_date=27.08.2026&end_date=27.11.2026"
+    }
+  ],
+  "log": [
+    {
+      "event": "dates_typed",
+      "isin": "UZ7043200003",
+      "begin": "27.08.2026",
+      "end": "27.11.2026"
+    },
+    {
+      "event": "page_size_all_selected",
+      "isin": "UZ7043200003"
+    },
+    {
+      "event": "dates_typed",
+      "isin": "UZ7001560000",
+      "begin": "27.08.2026",
+      "end": "27.11.2026"
+    },
+    {
+      "event": "page_size_all_selected",
+      "isin": "UZ7001560000"
+    }
+  ],
+  "finished_at_tashkent": "2026-11-28T12:17:03.073795+05:00"
+}

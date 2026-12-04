@@ -1,0 +1,36 @@
+{
+  "source_url": "https://www.uzse.uz/isu_infos/STK",
+  "source_kind": "stock_exchange_daily_summary",
+  "source_name": "Tashkent Republican Stock Exchange (UZSE)",
+  "securities": {
+    "URTS": "UZ7043200003",
+    "AGBA": "UZ7001560000"
+  },
+  "window": {
+    "mode": "rolling",
+    "months": 3,
+    "fixed_begin": "24.08.2026",
+    "fixed_end": "20.11.2026"
+  },
+  "timezone": "Asia/Tashkent",
+  "interval": "trading day",
+  "min_intervals_per_product": 20,
+  "test_intervals": 4,
+  "future_intervals": 4,
+  "model": "two_parameter: a * (price_start / p_ref) ** (-b)",
+  "changed_price_scenario": -0.05,
+  "browser": {
+    "timeout_ms": 30000,
+    "retries": 2
+  },
+  "holidays": {
+    "2026-08-31": "extra day off (presidential decree, shifted from a weekend)",
+    "2026-09-01": "Independence Day",
+    "2026-10-01": "Teachers' and Mentors' Day",
+    "2026-12-08": "Constitution Day",
+    "2026-12-31": "day off moved from Saturday 12 December (presidential decree)"
+  },
+  "holidays_verified_through": "2026-12-31",
+  "independent_source_required_unless_instructor_assigns_fixture": true,
+  "teaching_fixture_used_as_assessed_source": false
+}

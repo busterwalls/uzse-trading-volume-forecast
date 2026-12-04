@@ -1,0 +1,33 @@
+{
+  "source": "live Playwright collection run_20261128T121657088119",
+  "attribution": "Source: Tashkent Republican Stock Exchange (UZSE), https://www.uzse.uz",
+  "window": {
+    "begin": "27.08.2026",
+    "end": "27.11.2026",
+    "mode": "rolling",
+    "months": 3,
+    "resolved_at_tashkent": "2026-11-28T12:16:57.086943+05:00"
+  },
+  "forecast_origin": "2026-11-28T00:00:00+05:00",
+  "data_captured_at": "2026-11-28T12:17:02.974434+05:00",
+  "rows_per_product": {
+    "UZ7001560000": 64,
+    "UZ7043200003": 64
+  },
+  "aligned_days": 64,
+  "excluded_rows": 0,
+  "all_page_reconciliation_checks_ok": true,
+  "holiday_list_warning": null,
+  "unexplained_weekday_gaps": [],
+  "figures": [
+    "sales.png",
+    "prices.png",
+    "reviews.png",
+    "price_sales.png",
+    "correlations.png",
+    "forecast_residuals.png"
+  ],
+  "python": "3.14.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1"
+}

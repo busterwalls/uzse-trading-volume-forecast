@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teaching Shop Archive</title>
+<style>body{font:16px sans-serif;max-width:1200px;margin:auto;padding:2rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:.35rem;font-size:.82rem}button{padding:1rem;margin:1rem 0}</style></head>
+<body><h1>Teaching Shop: synthetic sales archive</h1><p>Original teaching data. These are not real transactions. Historical daily totals are displayed after JavaScript runs. The sample prices have no prescribed real-world currency. Dates use Asia/Tashkent (+05:00).</p>
+<p>Rows loaded: <span data-testid="row-count">0</span> of 168</p>
+<table><thead><tr><th>Product</th><th>Interval start</th><th>Price at start (source unit)</th><th>Rating at start</th><th>Reviews at start</th><th>Interval units</th></tr></thead>
+<tbody data-testid="history"></tbody></table><button data-testid="load-more">Load next archive batch</button>
+<script src="archive.js"></script><script>
+let loaded=0; const size=14; const button=document.querySelector('[data-testid="load-more"]');
+function appendBatch(){ button.disabled=true; setTimeout(()=>{
+ const next=window.ARCHIVE.slice(loaded,loaded+size);
+ for(const record of next){const row=document.createElement('tr');row.dataset.testid='history-row';
+ row.dataset.record=JSON.stringify(record);
+ for(const field of ['product_name','interval_start','price_start','rating_start','review_count_start','sales_units']){
+ const cell=document.createElement('td');cell.dataset.field=field;cell.textContent=record[field];row.appendChild(cell);}
+ document.querySelector('[data-testid="history"]').appendChild(row);}
+ loaded+=next.length;document.querySelector('[data-testid="row-count"]').textContent=loaded;
+ button.disabled=loaded>=window.ARCHIVE.length;if(button.disabled)button.textContent='Archive complete';
+ },120);}
+button.addEventListener('click',appendBatch);appendBatch();
+</script></body></html>

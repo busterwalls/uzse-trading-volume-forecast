@@ -1,0 +1,9 @@
+,price_start,price_change_pct,sales_units,lag1_sales,is_weekend,is_holiday,rating_start,review_count_start
+price_start,1.0,0.3108621048740994,0.13615854614947143,0.20781263341061038,,,,
+price_change_pct,0.3108621048740994,1.0,-0.099350134151355,-0.0560301119325175,,,,
+sales_units,0.13615854614947143,-0.099350134151355,1.0,0.36285522273425497,,,,
+lag1_sales,0.20781263341061038,-0.0560301119325175,0.36285522273425497,1.0,,,,
+is_weekend,,,,,,,,
+is_holiday,,,,,,,,
+rating_start,,,,,,,,
+review_count_start,,,,,,,,
